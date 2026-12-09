@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Curseur personnalisé -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Particules de fond -->
+  <canvas id="particles"></canvas>
+
+  <!-- Contrôle audio -->
+  <button id="audio-toggle" title="Activer/Désactiver le son">
+    🔊
+  </button>
+  <audio id="bg-audio" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Panneau de personnalisation couleurs -->
+  <div id="color-panel">
+    <h3>🎨 Personnaliser</h3>
+    <label>Couleur principale
+      <input type="color" id="primary-color" value="#ff006e">
+    </label>
+    <label>Couleur secondaire
+      <input type="color" id="secondary-color" value="#8338ec">
+    </label>
+    <label>Couleur d'accent
+      <input type="color" id="accent-color" value="#3a86ff">
+    </label>
+    <label>Couleur du fond
+      <input type="color" id="bg-color" value="#0a0a0a">
+    </label>
+    <button id="reset-colors">Réinitialiser</button>
+  </div>
+
+  <!-- Hero section -->
+  <header class="hero">
+    <h1 class="glitch" data-text="BIENVENUE">BIENVENUE</h1>
+    <p class="subtitle">Portfolio créatif • Design • Code • Art</p>
+    <div class="scroll-indicator">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- Section à propos -->
+  <section class="about reveal">
+    <h2 class="section-title">À PROPOS</h2>
+    <p>Je crée des expériences digitales uniques...</p>
+  </section>
+
+  <!-- Section projets -->
+  <section class="projects">
+    <h2 class="section-title reveal">PROJETS</h2>
+    <div class="grid">
+      <div class="card tilt">
+        <div class="card-inner">
+          <h3>Projet 1</h3>
+          <p>Description</p>
+        </div>
+      </div>
+      <div class="card tilt">
+        <div class="card-inner">
+          <h3>Projet 2</h3>
+          <p>Description</p>
+        </div>
+      </div>
+      <div class="card tilt">
+        <div class="card-inner">
+          <h3>Projet 3</h3>
+          <p>Description</p>
+        </div>
+      </div>
+      <div class="card tilt">
+        <div class="card-inner">
+          <h3>Projet 4</h3>
+          <p>Description</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section contact -->
+  <section class="contact reveal">
+    <h2 class="section-title">CONTACT</h2>
+    <a href="mailto:ton@email.com" class="magnetic-btn">ÉCRIS-MOI</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
